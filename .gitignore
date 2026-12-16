@@ -1,6 +1,7 @@
 *.docx#
-test/
 *.pptx
 *.docx
 __pycache__
+venv
+.venv
 

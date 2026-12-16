@@ -68,12 +68,6 @@ fun StatsScreen(viewModel: StatsViewModel) {
                 colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)
             ) {
                 Column(modifier = Modifier.padding(16.dp)) {
-                    Text(
-                        text = "Користувач: ${currentUser?.displayName}",
-                        style = MaterialTheme.typography.titleSmall,
-                        color = MaterialTheme.colorScheme.primary
-                    )
-                    Spacer(modifier = Modifier.height(12.dp))
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceAround
@@ -155,7 +149,7 @@ fun ResultHistoryCard(result: TestResultModel) {
             )
             Spacer(modifier = Modifier.height(4.dp))
             Text(
-                text = "Результат: ${result.correctCount} / ${result.totalQuestions} правильних (помилок: ${result.wrongCount})",
+                text = "Результат: ${result.correctCount} / ${result.totalQuestions} правильних",
                 style = MaterialTheme.typography.bodyMedium
             )
         }
