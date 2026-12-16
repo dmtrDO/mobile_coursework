@@ -2,4 +2,5 @@
 test/
 *.pptx
 *.docx
+__pycache__
 
