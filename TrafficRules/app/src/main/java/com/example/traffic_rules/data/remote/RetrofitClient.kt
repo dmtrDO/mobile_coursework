@@ -13,7 +13,8 @@ object AuthTokenHolder {
 
 object RetrofitClient {
 
-    const val BASE_URL = "http://127.0.0.1:8000/"
+    //const val BASE_URL = "http://127.0.0.1:8000/"
+    const val BASE_URL = "https://librwebapp.pythonanywhere.com/"
 
     private val okHttp: OkHttpClient by lazy {
         OkHttpClient.Builder()
